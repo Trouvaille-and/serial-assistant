@@ -1,5 +1,7 @@
 # 串口调试助手（Serial Assistant）
 
+GitHub 仓库：<https://github.com/Trouvaille-and/serial-assistant>
+
 一个面向单片机开发与嵌入式调试的轻量桌面串口工具，使用 **Python 3.10+**、**PySide6** 与 **pyserial** 编写。界面简洁实用，串口收发逻辑与图形界面分离，代码保持清晰，适合作为日常调试工具，也适合作为学习 PySide6 与串口通信的示例项目。
 
 > 当前版本：`0.1.0`（Alpha）。这是一个纯本地调试工具：**不联网、不安装驱动、不烧录固件、不启动其他程序**。
@@ -98,7 +100,7 @@ serial-assistant/
 ### 1. 获取代码
 
 ```bash
-git clone <你的仓库地址>
+git clone https://github.com/Trouvaille-and/serial-assistant.git
 cd serial-assistant
 ```
 
